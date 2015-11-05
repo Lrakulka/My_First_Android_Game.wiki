@@ -17,4 +17,5 @@ You are controlling character which in jacket.
 Your character is controlling by two sticks. 
 Left stick for aiming and shooting.
 Right stick for moving and boosting.
+
 P.S.I took sprites from here http://www.famitsu.com/freegame/tool/chibi/index2.html
