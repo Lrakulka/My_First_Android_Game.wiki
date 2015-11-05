@@ -1,5 +1,5 @@
 My_First_Android_Game is my first project for Android operation system.
-The game is a basic 2D game with effect of size changing(Characters which close to the screen top are smaller then those which on the bottom)
+The game is a simple 2D game with effect of size changing(Characters which close to the top of screen are smaller then those which on the bottom)
 ![Screenshot of game](https://github.com/Lrakulka/My_First_Android_Game/blob/master/app/GameScreen.png)
 ### Characters 
 There are four types of character:
@@ -20,4 +20,4 @@ Your character is controlling by two sticks.
 Left stick for aiming and shooting.
 Right stick for moving and boosting.
 
-P.S.I took sprites from here http://www.famitsu.com/freegame/tool/chibi/index2.html
+P.S. I took sprites from thise site http://www.famitsu.com/freegame/tool/chibi/index2.html
